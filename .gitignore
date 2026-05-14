@@ -1,0 +1,50 @@
+# Archivos de Gradle
+.gradle/
+build/
+**/build/
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Archivos generados por Android
+local.properties
+*.iml
+*.ipr
+*.iws
+
+# Keystores (NUNCA subir al repositorio)
+*.jks
+*.keystore
+keystore.properties
+
+# Archivos de Firebase
+google-services.json
+
+# Credenciales de Fastlane (sensibles)
+fastlane/google-play-credentials.json
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Reportes y coverage
+*/build/reports/
+*/build/test-results/
+*/build/jacoco/
+
+# Variables de entorno locales
+.env
+.env.local
+
+# Ruby / Bundler
+.bundle/
+vendor/

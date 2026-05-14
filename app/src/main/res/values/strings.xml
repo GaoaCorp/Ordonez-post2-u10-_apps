@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyApp</string>
+    <string name="legacy_home_title">Pantalla Legacy</string>
+    <string name="new_home_title">Nueva Pantalla (Feature Flag activo)</string>
+</resources>
